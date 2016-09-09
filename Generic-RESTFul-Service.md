@@ -1,5 +1,7 @@
 Welcome to the GenericWebApi wiki!
 
+I would like to develop a generic RESTFul Service that execute SQL Server stored procedures and returns the resultset as json.
+
 This application uses MS SQL Server / AdventureWorks2014 Sample database.
 
 routeTemplate: "api/{controller}/{proc}/{parameters}"
