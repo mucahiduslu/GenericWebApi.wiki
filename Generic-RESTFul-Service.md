@@ -1,4 +1,4 @@
-Welcome to the GenericWebApi wiki!
+Hi developers !
 
 I would like to develop a generic RESTFul Service that execute SQL Server stored procedures and returns the resultset as json.
 
